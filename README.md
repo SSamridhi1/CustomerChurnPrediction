@@ -1,6 +1,6 @@
 # 🔄 Customer Churn Prediction
 
-[![Live Demo](https://img.shields.io/badge/🚀-Live_Demo-red?style=for-the-badge&logo=streamlit)](https://YOUR-APP-NAME.streamlit.app)
+[![Live Demo](https://img.shields.io/badge/🚀-Live_Demo-red?style=for-the-badge&logo=streamlit)](samridhichurnprediction1.streamlit.app)
 
 ---
 
