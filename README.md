@@ -1,14 +1,14 @@
-# 🔄 Customer Churn Prediction
+#  Customer Churn Prediction
 
 [![Live Demo](https://img.shields.io/badge/🚀-Live_Demo-red?style=for-the-badge&logo=streamlit)](https://veenaa-churn-prediction.streamlit.app)
 
 ---
 
-An end-to-end **Data Analytics and Machine Learning** project that predicts customer churn using the **Telco Customer Churn Dataset**. This project demonstrates the complete analytics workflow—from SQL-based business analysis and exploratory data analysis (EDA) to Machine Learning, Power BI dashboard development, and deployment with Streamlit.
+An end-to-end **Data Analytics and Machine Learning** project that predicts customer churn using the **Telco Customer Churn Dataset**. This project demonstrates the complete analytics workflow—from SQLbased business analysis and exploratory data analysis (EDA) to Machine Learning, Power BI dashboard development, and deployment with Streamlit.
 
 ---
 
-# 📌 Project Overview
+#  Project Overview
 
 Customer churn is one of the biggest challenges faced by subscription-based businesses. Understanding why customers leave helps organizations improve customer retention and reduce revenue loss.
 
@@ -209,39 +209,7 @@ The application allows users to enter customer details and instantly receive chu
 
 ---
 
-## Confusion Matrix
-
-![Confusion Matrix](data/visuals/confusion_matrix.png)
----
-
-# 🚀 Installation
-
-## 1. Clone the Repository
-
-```bash
-git clone https://github.com/veenaa-p/customer-churn-prediction.git
-```
-
-## 2. Navigate to the Project
-
-```bash
-cd customer-churn-prediction
-```
-
-## 3. Install Required Libraries
-
-```bash
-pip install -r requirements.txt
-```
-
-## 4. Run the Streamlit Application
-
-```bash
-streamlit run app/app.py
-```
----
-
-# 🔮 Future Improvements
+#  Future Improvements
 
 - Improve model performance through hyperparameter tuning.
 - Compare additional algorithms such as XGBoost and LightGBM.
@@ -250,11 +218,11 @@ streamlit run app/app.py
 - Add explainable AI techniques (e.g., SHAP) for better model interpretability.
   ---
 
-# 👩‍💻 Author
+#  Author
 
-**Veena P**
+**samridhi srivastava**
 
 Data Analyst | Python | SQL | Power BI | Machine Learning | Streamlit
 
-📧 Feel free to connect and explore my projects on GitHub.
+
 
